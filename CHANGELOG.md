@@ -2,8 +2,13 @@
 
 One entry per store release, from the What's New notes. The newest is first.
 
+## 4.0.3 — November 2026
+- App Store: 29 November 2026. Google Play: in review.
+- Settings: the "rate the app" card goes away for good once you have tapped through to rate.
+- General bug fixes and stability improvements.
+
 ## 4.0.2 — November 2026
-- App Store: 26 November 2026. Google Play: in review.
+- App Store: 26 November 2026. Google Play: replaced by 4.0.3 before it was published.
 - iPad: Calendar, Library and Settings now share Home's layout, with titles at the same height and cards in the same column.
 - Hisn al-Muslim: a dua link or a Daily Dua widget tap now opens right at that dua, even the first time.
 - Selected Duas: long Arabic duas no longer run under the favourite heart.
