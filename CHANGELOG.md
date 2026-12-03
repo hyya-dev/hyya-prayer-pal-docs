@@ -3,7 +3,7 @@
 One entry per store release, from the What's New notes. The newest is first.
 
 ## 4.0.4 — November 2026
-- App Store: 30 November 2026. Google Play: in review.
+- App Store: 30 November 2026. Google Play: 3 December 2026.
 - New: Ramadan Khatm. Read the entire Quran this Ramadan, one juz per day. From 1 Ramadan, the Quran list shows today's juz, your progress out of 30 juz, and a button to jump to the next juz.
 - iPad: the verse view no longer goes blank while scrolling.
 - iPhone Duo: the verse view shows on the two-page layout.
