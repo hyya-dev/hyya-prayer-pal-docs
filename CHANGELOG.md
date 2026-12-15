@@ -2,6 +2,14 @@
 
 One entry per store release, from the What's New notes. The newest is first.
 
+## 4.1.0 — December 2026
+- Google Play: 15 December 2026. App Store: not yet; it still has 4.0.4.
+- Read the Quran as a Mushaf: 604 pages in Arabic, or a matching translated page.
+- 32 reciters, with every verse highlighted as it is recited.
+- Quran translation in 58 languages, Tafsir in 30, Hisn al-Muslim in 27.
+- Library redesigned, with one language menu on every page.
+- Clearer location alerts for the Qibla and prayer times.
+
 ## 4.0.4 — November 2026
 - App Store: 30 November 2026. Google Play: 3 December 2026.
 - New: Ramadan Khatm. Read the entire Quran this Ramadan, one juz per day. From 1 Ramadan, the Quran list shows today's juz, your progress out of 30 juz, and a button to jump to the next juz.
