@@ -2,6 +2,14 @@
 
 One entry per store release, from the What's New notes. The newest is first.
 
+## 4.1.1 — December 2026
+- Google Play: 27 December 2026. App Store: not yet; it still has 4.0.4.
+- Back now works everywhere, one step at a time.
+- Widgets show prayer times in your chosen city's time zone.
+- Settings now show when your device blocks location or notifications, with a button to device settings.
+- The Islamic Calendar opens in your Library language until you choose another.
+- If you decline a location request, it no longer reappears right away.
+
 ## 4.1.0 — December 2026
 - Google Play: 15 December 2026. App Store: not yet; it still has 4.0.4.
 - Read the Quran as a Mushaf: 604 pages in Arabic, or a matching translated page.
