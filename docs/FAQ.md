@@ -1,7 +1,7 @@
 # FAQ
 
 ### Why are my prayer times a few minutes different from my local masjid?
-Prayer times depend on the calculation method. Each country gets its own default method automatically. If your masjid follows another one, choose it in **Settings → Calculations**. You can also adjust a single prayer time by hand; a pen mark shows any time you have changed.
+Prayer times depend on the calculation method. The app sets a default method for each country automatically. If your masjid follows another one, choose it in **Settings → Calculations**. You can also adjust a single prayer time by hand; a pen mark shows any time you have changed.
 
 ### The Qibla needle seems off. What can I do?
 - Hold the phone flat, away from metal, speakers, magnets and chargers.
