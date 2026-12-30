@@ -54,7 +54,7 @@ One entry per store release, from the What's New notes. The newest is first.
 - Mushaf view: the Quran page by page, like the printed Madani Mushaf, in the King Fahd Complex font.
 - Two pages side by side on foldables and tablets.
 - Daily Dua widget: a new dua on your Home Screen each day.
-- Selected Duas: 92 short duas in 13 themes, each with its source; save your favourites.
+- Selected Duas: 92 short duas in 13 themes, with the hadith or Quran reference where a dua has one; save your favorites.
 - Manasik: the Talbiyah and the duas of Tawaf and Sa'i, with a pronunciation guide in Latin letters.
 - More national calculation methods and more cities.
 
